@@ -26,6 +26,10 @@ def add_book():
         return redirect("/")
     return render_template("add_book.html")
 
+@app.route("/edit", methods=["GET", "POST"])
+def edit_book():
+    if request.method == "POST":
+        
 
 
 if __name__ == "__main__":

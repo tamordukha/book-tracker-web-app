@@ -5,8 +5,8 @@
   <title>My Books</title>
   <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}"> 
 </head>
-<h1>My Books</h1>
-
+<h1>My Book Tracker</h1>
+<h2>My books</h2>
 <ul>
   {% for book in books %}
     <li>
@@ -14,6 +14,7 @@
       <span class="book-rating">{{book.rating}}/5</span> 
       (<span class="book-status">{{book.status}}</span>)
     </li>
+    <a href="/edit">Edit book</a>
   {% endfor %}
 </ul>
 

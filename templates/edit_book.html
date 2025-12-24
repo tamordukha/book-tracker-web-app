@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{ title }}</title>
+</head>
+<body>
+    <h2>Adding a new book</h2>
+
+    <form method="POST">
+        <p>
+            <label>Title: {{title}}</label>
+            <input type="text" name="title" required>
+        </p>
+
+        <p>
+            <label>Author: {{author}}</label>
+            <input type="text" name="author" required>
+        </p>
+
+        <p>
+            <label>Status: {{status}}</label>
+            <select name="status">
+                <option value="reading">reading</option>
+                <option value="done">done</option>
+            </select>
+        </p>
+
+        <p>
+            <label>Raiting: {{raiting}}</label>
+            <input type="number" name="rating" min="1" max="5" value="5">
+        </p>
+
+        <p>
+            <label>Notes: {{notes}}</label>
+            <textarea name="notes" rows="4"></textarea>
+        </p>
+
+
+        <button type="submit">Save</button>
+        <a href="{{ url_for('index') }}">
+            <button type="button">Back</button>
+        </a>
+
+
+    </form>
+    
+</body>
+
+</html>
