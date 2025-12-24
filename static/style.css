@@ -1,0 +1,9 @@
+.book-rating {
+  color: #ff5733; /* Оранжевый цвет для рейтинга */
+  font-weight: bold;
+}
+
+.book-status {
+  color: #3371ff; /* Синий цвет для статуса */
+  font-weight: bold;
+}
