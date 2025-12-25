@@ -56,5 +56,18 @@ def edit_book(book_id):
     
     return render_template("edit_book.html", book=book)
 
+@app.route("/delete/<int:book_id>")
+def delete_book(book_id):
+    for b in books:
+        if b["id"] == book_id:
+            books.remove(b)
+            return redirect("/")
+
+    return "Book not found", 404
+
+
+    
+
+
 if __name__ == "__main__":
     app.run(debug=True)
