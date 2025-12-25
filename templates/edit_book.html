@@ -8,31 +8,31 @@
 
     <form method="POST">
         <p>
-            <label>Title: {{title}}</label>
-            <input type="text" name="title" required>
+            <label>Title:</label>
+            <input type="text" name="title" value="{{ book.title }}" required>
         </p>
 
         <p>
-            <label>Author: {{author}}</label>
-            <input type="text" name="author" required>
+            <label>Author:</label>
+            <input type="text" name="author" value="{{ book.author }}" required>
         </p>
 
         <p>
-            <label>Status: {{status}}</label>
+            <label>Status:</label>
             <select name="status">
-                <option value="reading">reading</option>
-                <option value="done">done</option>
+                <option value="reading" {% if book.status == 'reading' %}selected{% endif %}>reading</option>
+                <option value="done" {% if book.status == 'done' %}selected{% endif %}>done</option>
             </select>
         </p>
 
         <p>
-            <label>Raiting: {{raiting}}</label>
-            <input type="number" name="rating" min="1" max="5" value="5">
+            <label>Rating:</label>
+            <input type="number" name="rating" min="1" max="5" value="{{ book.rating }}">
         </p>
 
         <p>
-            <label>Notes: {{notes}}</label>
-            <textarea name="notes" rows="4"></textarea>
+            <label>Notes:</label>
+            <textarea name="notes" rows="4">{{ book.notes }}</textarea>
         </p>
 
 
