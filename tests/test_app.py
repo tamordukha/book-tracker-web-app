@@ -65,7 +65,7 @@ def test_delete_book(client):
 
     response = client.get("/delete/1")
 
-    assert response.status_code == 302   # redirect
-    assert len(books) == 0               # книга удалена
+    assert response.status_code == 302
+    assert len(books) == 0
 
 
